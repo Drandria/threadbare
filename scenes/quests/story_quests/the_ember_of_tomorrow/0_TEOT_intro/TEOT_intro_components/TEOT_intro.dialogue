@@ -1,0 +1,16 @@
+# SPDX-FileCopyrightText: The Threadbare Authors
+# SPDX-License-Identifier: MPL-2.0
+
+~ start
+do animation_player.play(&"walk_on")
+do animation_player.animation_finished
+In a future where the world has grown silent and grey, a lone traveler works tirelessly in their laboratory.
+They’ve built a machine — not to escape, but to return.
+To journey into the past, where emotion and color once thrived, and bring back a spark strong enough to reignite the flame of passion.
+The traveler adjusts the final piece of the bracelet. A soft hum fills the room, the first hint of life in years.
+They fasten the bracelet to their wrist.
+do animation_player.play(&"walk_off")
+The light intensifies, swirling around them in waves of white and gold.
+Then, in a blinding flash — the lab, the machines, and the silence vanish.
+The journey through time begins.
+=> END

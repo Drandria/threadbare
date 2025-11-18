@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://bb1g8ftnxjhvh"
+path="res://.godot/imported/NO_EDIT_sequence_puzzle.dialogue-09cb57d33cd8436e0299f137fed8a138.tres"
+
+[deps]
+
+source_file="res://scenes/quests/story_quests/the_ember_of_tomorrow/3_NO_EDIT_sequence_puzzle/NO_EDIT_sequence_puzzle.dialogue"
+dest_files=["res://.godot/imported/NO_EDIT_sequence_puzzle.dialogue-09cb57d33cd8436e0299f137fed8a138.tres"]
+
+[params]
+
+defaults=true

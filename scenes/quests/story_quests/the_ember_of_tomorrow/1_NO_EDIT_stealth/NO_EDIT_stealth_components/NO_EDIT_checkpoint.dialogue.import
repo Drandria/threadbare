@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://cppk2qynt485b"
+path="res://.godot/imported/NO_EDIT_checkpoint.dialogue-d24b78777482c03378bea6a2cc8823e6.tres"
+
+[deps]
+
+source_file="res://scenes/quests/story_quests/the_ember_of_tomorrow/1_NO_EDIT_stealth/NO_EDIT_stealth_components/NO_EDIT_checkpoint.dialogue"
+dest_files=["res://.godot/imported/NO_EDIT_checkpoint.dialogue-d24b78777482c03378bea6a2cc8823e6.tres"]
+
+[params]
+
+defaults=true
