@@ -1,6 +1,8 @@
 # SPDX-FileCopyrightText: The Threadbare Authors
 # SPDX-License-Identifier: MPL-2.0
 ~ start
-Select the CollectibleItem node and set "Next Scene" and "Item > Type" in the Inspector.
-You're doin' great!
+When the Traveler finally reaches the central fissure, the labyrinth trembles.
+The stone paths begin to dissolve, one by one, falling into the light below.
+The voice of the Time Guide fades with a whisper:
+“Every step toward the past burns a fragment of your present. Choose carefully what you wish
 => END
