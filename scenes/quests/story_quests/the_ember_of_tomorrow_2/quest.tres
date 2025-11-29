@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="Quest" load_steps=3 format=3 uid="uid://cx673cr40gsdb"]
+
+[ext_resource type="Script" uid="uid://dts1hwdy3phin" path="res://scenes/menus/storybook/components/quest.gd" id="1_4y2hh"]
+[ext_resource type="SpriteFrames" uid="uid://tki6tn477o34" path="res://scenes/quests/story_quests/the_ember_of_tomorrow_2/NO_EDIT_player_components/NO_EDIT_player.tres" id="2_s6goj"]
+
+[resource]
+script = ExtResource("1_4y2hh")
+title = "The Ember of Tomorrow"
+description = "The Ember of Tomorrow follows a lone traveler from a distant future where color and emotion have vanished from the world.
+Driven by a faint hope, they venture into the Labyrinth of Time — a fragile space between eras — seeking a path back to the past.
+
+There, the traveler must recover the forgotten spark of passion through a ritual of memory, piecing together echoes of what humanity once felt.
+
+With the ember in hand, they return to their silent era to reignite the flame of tomorrow, restoring creativity, warmth, and meaning to a future that had forgotten how to dream."
+authors = Array[String](["RANDRIANANDRASANA Dina"])
+first_scene = "uid://rpcpfypxikkl"
+sprite_frames = ExtResource("2_s6goj")
+animation_name = &"idle"
+metadata/_custom_type_script = "uid://dts1hwdy3phin"

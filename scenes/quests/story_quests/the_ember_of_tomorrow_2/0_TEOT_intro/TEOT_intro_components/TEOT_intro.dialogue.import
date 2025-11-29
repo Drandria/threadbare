@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://bu0n80prbpkq8"
+path="res://.godot/imported/TEOT_intro.dialogue-745c076d290a7b30c7f1cfb5258c1cfd.tres"
+
+[deps]
+
+source_file="res://scenes/quests/story_quests/the_ember_of_tomorrow_2/0_TEOT_intro/TEOT_intro_components/TEOT_intro.dialogue"
+dest_files=["res://.godot/imported/TEOT_intro.dialogue-745c076d290a7b30c7f1cfb5258c1cfd.tres"]
+
+[params]
+
+defaults=true

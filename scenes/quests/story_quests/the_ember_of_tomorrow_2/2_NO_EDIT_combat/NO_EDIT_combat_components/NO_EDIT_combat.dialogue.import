@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://8n56r3fg8k7c"
+path="res://.godot/imported/NO_EDIT_combat.dialogue-17c97122e3afdfcb998eb3abd5670df5.tres"
+
+[deps]
+
+source_file="res://scenes/quests/story_quests/the_ember_of_tomorrow_2/2_NO_EDIT_combat/NO_EDIT_combat_components/NO_EDIT_combat.dialogue"
+dest_files=["res://.godot/imported/NO_EDIT_combat.dialogue-17c97122e3afdfcb998eb3abd5670df5.tres"]
+
+[params]
+
+defaults=true

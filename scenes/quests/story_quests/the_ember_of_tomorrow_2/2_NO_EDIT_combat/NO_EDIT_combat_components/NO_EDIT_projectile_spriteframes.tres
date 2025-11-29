@@ -1,0 +1,19 @@
+[gd_resource type="SpriteFrames" load_steps=3 format=3 uid="uid://cobl2wlde25py"]
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_wo388"]
+load_path = "res://.godot/imported/NO_EDIT_projectile.png-4581884cf577be877534f3765a2886b7.ctex"
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_a6ony"]
+atlas = SubResource("CompressedTexture2D_wo388")
+region = Rect2(0, 0, 64, 64)
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_a6ony")
+}],
+"loop": true,
+"name": &"default",
+"speed": 10.0
+}]

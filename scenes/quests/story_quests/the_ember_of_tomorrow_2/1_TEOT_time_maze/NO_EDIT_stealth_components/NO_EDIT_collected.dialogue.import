@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://c1ebabrsrbsbi"
+path="res://.godot/imported/NO_EDIT_collected.dialogue-b3dc1358916b1a7b57eeb988739b4fce.tres"
+
+[deps]
+
+source_file="res://scenes/quests/story_quests/the_ember_of_tomorrow_2/1_TEOT_time_maze/NO_EDIT_stealth_components/NO_EDIT_collected.dialogue"
+dest_files=["res://.godot/imported/NO_EDIT_collected.dialogue-b3dc1358916b1a7b57eeb988739b4fce.tres"]
+
+[params]
+
+defaults=true

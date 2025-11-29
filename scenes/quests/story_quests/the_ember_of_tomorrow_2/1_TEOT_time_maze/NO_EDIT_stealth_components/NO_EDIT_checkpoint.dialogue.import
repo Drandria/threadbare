@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://xmm7nlguwr3"
+path="res://.godot/imported/NO_EDIT_checkpoint.dialogue-f1f9ac0c055d161d3800c3175624d837.tres"
+
+[deps]
+
+source_file="res://scenes/quests/story_quests/the_ember_of_tomorrow_2/1_TEOT_time_maze/NO_EDIT_stealth_components/NO_EDIT_checkpoint.dialogue"
+dest_files=["res://.godot/imported/NO_EDIT_checkpoint.dialogue-f1f9ac0c055d161d3800c3175624d837.tres"]
+
+[params]
+
+defaults=true
